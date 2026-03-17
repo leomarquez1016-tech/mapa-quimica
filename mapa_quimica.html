@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html>
+
+<style>
+
+body{
+font-family: Arial;
+text-align:center;
+background-color:#e8f4ff;
+}
+
+button{
+font-size:20px;
+margin:10px;
+padding:10px;
+border-radius:10px;
+cursor:pointer;
+}
+
+#info{
+margin-top:20px;
+font-size:20px;
+background:white;
+padding:10px;
+border-radius:10px;
+}
+
+</style>>
+<title>Mapa mental de química</title>
+</head>
+
+<body>
+
+<h1>Mapa Mental de Química</h1>
+
+<p>Haz clic en los iconos para ver información</p>
+
+</body<h1>Mapa Mental de Química</h1>
+
+<div>
+
+<button onclick="mostrarAtomo()">⚛️ Átomo</button>
+
+<button onclick="mostrarMateria()">🧪 Materia</button>
+
+<button onclick="mostrarEnlace()">🔗 Enlaces</button>
+
+</div>
+
+<p id="info"></p>>
+
+</html>
+<script>
+
+function mostrarAtomo(){
+document.getElementById("info").innerHTML =
+"El átomo es la unidad básica de la materia.";
+}
+
+function mostrarMateria(){
+document.getElementById("info").innerHTML =
+"La materia es todo lo que tiene masa y ocupa espacio.";
+}
+
+function mostrarEnlace(){
+document.getElementById("info").innerHTML =
+"Un enlace químico es la fuerza que mantiene unidos a los átomos.";
+}
+
+</script>
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Mapa mental de química</title>
+
+<style>
+
+body{
+text-align:center;
+font-family:Arial;
+background:#f0f0f0;
+}
+
+.contenedor{
+position:relative;
+display:inline-block;
+}
+
+.contenedor img{
+width:900px;
+}
+
+.icono{
+position:absolute;
+font-size:30px;
+cursor:pointer;
+}
+
+.info{
+margin-top:20px;
+background:white;
+padding:10px;
+border-radius:10px;
+width:400px;
+margin-left:auto;
+margin-right:auto;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h1>Mapa mental de química</h1>
+
+<div class="contenedor">
+
+<img src="mapa.png">
+
+<span class="icono" style="top:120px; left:420px;" onclick="atomo()">⚛️</span>
+
+<span class="icono" style="top:300px; left:200px;" onclick="materia()">🧪</span>
+
+<span class="icono" style="top:220px; left:650px;" onclick="enlace()">🔗</span>
+
+</div>
+
+<div id="info" class="info">
+Haz clic en un icono
+</div>
+
+<script>
+
+function atomo(){
+document.getElementById("info").innerHTML =
+"El átomo es la unidad básica de la materia.";
+}
+
+function materia(){
+document.getElementById("info").innerHTML =
+"La materia es todo lo que tiene masa y ocupa espacio.";
+}
+
+function enlace(){
+document.getElementById("info").innerHTML =
+"Los enlaces químicos unen átomos para formar moléculas.";
+}
+
+</script>
+
+</body>
+
+</html>
